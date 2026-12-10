@@ -35,6 +35,24 @@ const createProjectCover = (title, category, accent, artwork) => {
 
 export const projects = [
   {
+    id: 13,
+    title: "SL Schools Rugby",
+    description: "A live Sri Lanka schools rugby platform for match scores, tournaments, school profiles, player leaderboards, and real-time match updates.",
+    tech: "React / Supabase / Tailwind",
+    link: "https://github.com/Chanulaw/sl-schools-rugby",
+    liveLink: "https://sl-schools-rugby.vercel.app",
+    image: createProjectCover("SL Schools Rugby", "Live match platform", "#7ecb76", `
+      <rect x="55" y="85" width="340" height="220" rx="12"/>
+      <path d="M225 85v220M55 195h340"/>
+      <path d="M55 145h70M395 145h-70M55 245h70M395 245h-70"/>
+      <ellipse cx="225" cy="195" rx="58" ry="58"/>
+      <path d="M225 137v116M167 195h116"/>
+      <path d="M200 185q25-32 50 0q-25 32-50 0z"/>
+      <path d="M225 215v72M195 287h60"/>
+    `),
+    imageFit: "contain"
+  },
+  {
     id: 9,
     title: "Novera",
     description: "A website for Novera, an event organized by AIESEC in CINEC.",
