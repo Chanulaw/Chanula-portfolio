@@ -2,6 +2,9 @@ import noveraImage from './assets/novera.png';
 import kalanaFiberMillsImage from './assets/kalana-fiber-mills.png';
 import kunulinkImage from './assets/kunulink.png';
 import ocpApplicationImage from './assets/ocp-application.png';
+import cococycleImage from './assets/cococycle.jpg';
+import slSchoolsRugbyImage from './assets/sl-schools-rugby.jpg';
+import wijayarathneResidenceImage from './assets/wijayarathne-residence.jpg';
 
 const createProjectCover = (title, category, accent, artwork) => {
   const titleSize = title.length > 14 ? 48 : 64;
@@ -41,16 +44,7 @@ export const projects = [
     tech: "Next.js / Spring Boot / Supabase / Groq AI",
     link: "https://github.com/Chanulaw/CocoCycle",
     liveLink: "https://cococycle.vercel.app",
-    image: createProjectCover("CocoCycle", "Coir & coconut market", "#69d5a0", `
-      <path d="M120 140a118 118 0 0 1 205-25"/>
-      <path d="M332 76l-5 44-44-6"/>
-      <path d="M330 250a118 118 0 0 1-205 25"/>
-      <path d="M118 314l5-44 44 6"/>
-      <path d="M225 258v-68"/>
-      <path d="M225 190c-44-4-74-36-74-78 42 0 74 30 74 78z"/>
-      <path d="M225 206c40-4 68-32 68-70-38 0-68 28-68 70z"/>
-    `),
-    imageFit: "contain"
+    image: cococycleImage
   },
   {
     id: 15,
@@ -59,16 +53,7 @@ export const projects = [
     tech: "Astro / TypeScript / Upstash Redis / Vercel Blob",
     link: "https://github.com/Chanulaw/wijayarathne-residence-site",
     liveLink: "https://wijayarathne-residence-site.vercel.app",
-    image: createProjectCover("Wijayarathne Residence", "Boutique hospitality", "#e8b86d", `
-      <path d="M55 182L225 72l170 110"/>
-      <path d="M95 158v122h260V158"/>
-      <path d="M148 280v-78h56v78"/>
-      <rect x="242" y="198" width="66" height="48" rx="6"/>
-      <path d="M275 198v48M242 222h66"/>
-      <path d="M60 326q42-22 84 0t84 0 84 0 84 0"/>
-      <path d="M90 356q36-18 72 0t72 0 72 0 72 0" stroke-opacity=".55"/>
-    `),
-    imageFit: "contain"
+    image: wijayarathneResidenceImage
   },
   {
     id: 13,
@@ -77,16 +62,7 @@ export const projects = [
     tech: "React / Supabase / Tailwind",
     link: "https://github.com/Chanulaw/sl-schools-rugby",
     liveLink: "https://sl-schools-rugby.vercel.app",
-    image: createProjectCover("SL Schools Rugby", "Live match platform", "#7ecb76", `
-      <rect x="55" y="85" width="340" height="220" rx="12"/>
-      <path d="M225 85v220M55 195h340"/>
-      <path d="M55 145h70M395 145h-70M55 245h70M395 245h-70"/>
-      <ellipse cx="225" cy="195" rx="58" ry="58"/>
-      <path d="M225 137v116M167 195h116"/>
-      <path d="M200 185q25-32 50 0q-25 32-50 0z"/>
-      <path d="M225 215v72M195 287h60"/>
-    `),
-    imageFit: "contain"
+    image: slSchoolsRugbyImage
   },
   {
     id: 9,
