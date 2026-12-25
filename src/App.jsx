@@ -89,7 +89,7 @@ const profileModes = {
     aboutText: 'I design and build practical software systems across web, mobile, backend and AI. I focus on clean implementation, scalable architecture and solutions that work for real users.',
     focus: 'Web Systems, Backend & AI',
     currentRole: 'Software Engineering Student at CINEC',
-    projectIds: [13, 12, 1, 4, 9, 3, 11, 10, 5, 6, 7, 2],
+    projectIds: [14, 15, 13, 12, 1, 4, 9, 3, 11, 10, 5, 6, 7, 2],
   },
   combined: {
     label: 'Combined',
@@ -100,7 +100,7 @@ const profileModes = {
     aboutText: 'I am a Software Engineering student at CINEC with a passion for building scalable, high-impact systems. As the Business Development vice president at AIESEC in CINEC, I bridge technical execution with professional strategy and take on event and program leadership roles.',
     focus: 'Web Systems & Security',
     currentRole: 'AIESEC BD VP · Event & Program Leader',
-    projectIds: [13, 12, 11, 9, 1, 10, 4, 3, 7, 6, 5, 2],
+    projectIds: [14, 15, 13, 12, 11, 9, 1, 10, 4, 3, 7, 6, 5, 2],
   },
   business: {
     label: 'Business',
@@ -111,18 +111,22 @@ const profileModes = {
     aboutText: "I connect ideas, teams and organisations to create meaningful outcomes. As an Event Manager, I organized Novera '26, an AIESEC in CINEC fashion show and workshop. I also served as Program Leader for IEEE Xtreme 20.0 at the IEEE Student Branch, CINEC.",
     focus: 'Business Development & Partnerships',
     currentRole: "Event Manager · Program Leader",
-    projectIds: [13, 11, 9, 10, 12, 1, 7, 6, 3, 5, 4, 2],
+    projectIds: [14, 15, 13, 11, 9, 10, 12, 1, 7, 6, 3, 5, 4, 2],
   },
 };
 
 const profileProjectDescriptions = {
   engineering: {
+    14: 'A Next.js, Spring Boot, and Supabase marketplace with Groq AI-powered seller tools, JWT auth, SSE real-time chat, and an admin moderation dashboard.',
+    15: 'An Astro and TypeScript hospitality site with a password-protected admin CMS backed by Upstash Redis and Vercel Blob for live content and photo management.',
     13: 'A React and Supabase platform for live rugby scoring, tournament standings, school profiles and real-time match updates.',
     12: 'A Flutter and Dart platform that helps users locate essential medicines across hospitals and pharmacies.',
     11: 'A JavaScript campaign tracker with member profiles, points and department leaderboards.',
     1: 'A JavaScript and Node.js waste logistics platform for efficient collection and tracking workflows.',
   },
   business: {
+    14: 'A full-stack e-commerce and raw-material trading marketplace connecting Sri Lankan coconut and coir sellers, mills, and buyers with AI-assisted listings and order fulfillment.',
+    15: 'A boutique hospitality website for Wijayarathne Residence in Hikkaduwa, showcasing rooms, nearby attractions, and direct booking inquiries with an easy-to-use admin panel.',
     9: 'A focused event website created to support communication, promotion and the audience experience for Novera.',
     11: 'A campaign platform that improves performance visibility, team motivation and department competition.',
     10: 'A peer knowledge marketplace designed to make sharing and discovering student-created notes easier.',
