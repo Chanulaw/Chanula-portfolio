@@ -44,7 +44,8 @@ export const projects = [
     tech: "Next.js / Spring Boot / Supabase / Groq AI",
     link: "https://github.com/Chanulaw/CocoCycle",
     liveLink: "https://cococycle.vercel.app",
-    image: cococycleImage
+    image: cococycleImage,
+    imagePosition: "22% center"
   },
   {
     id: 15,
@@ -53,7 +54,8 @@ export const projects = [
     tech: "Astro / TypeScript / Upstash Redis / Vercel Blob",
     link: "https://github.com/Chanulaw/wijayarathne-residence-site",
     liveLink: "https://wijayarathne-residence-site.vercel.app",
-    image: wijayarathneResidenceImage
+    image: wijayarathneResidenceImage,
+    imagePosition: "8% top"
   },
   {
     id: 13,
@@ -62,7 +64,8 @@ export const projects = [
     tech: "React / Supabase / Tailwind",
     link: "https://github.com/Chanulaw/sl-schools-rugby",
     liveLink: "https://sl-schools-rugby.vercel.app",
-    image: slSchoolsRugbyImage
+    image: slSchoolsRugbyImage,
+    imagePosition: "22% top"
   },
   {
     id: 9,
