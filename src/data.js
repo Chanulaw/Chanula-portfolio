@@ -160,62 +160,6 @@ export const projects = [
     image: kunulinkImage
   },
   {
-    id: 2,
-    title: "ChatBot",
-    description: "An AI-driven conversational interface built to streamline automated user inquiries.",
-    tech: "Python / NLP",
-    link: "https://github.com/Chanulaw/ChatBot",
-    image: createProjectCover("ChatBot", "AI conversation", "#a99bff", `
-      <path d="M70 105a35 35 0 0 1 35-35h215a35 35 0 0 1 35 35v155a35 35 0 0 1-35 35H190l-78 55v-55h-7a35 35 0 0 1-35-35z"/>
-      <path d="M155 165h2M255 165h2M145 220q65 55 130 0"/>
-      <path d="M205 70V35M160 35h90"/>
-      <circle cx="205" cy="20" r="14"/>
-    `),
-    imageFit: "contain"
-  },
-  {
-    id: 3,
-    title: "CineMax",
-    description: "A high-end movie discovery platform focusing on refined UI/UX and cinematic aesthetics.",
-    tech: "CSS / HTML / JS",
-    link: "https://github.com/Chanulaw/CineMax",
-    image: createProjectCover("CineMax", "Discover cinema", "#f47f91", `
-      <path d="M75 115h300v215H75z"/>
-      <path d="M75 115l55-70h300l-55 70M130 45l-55 70M230 45l-55 70M330 45l-55 70M430 45l-55 70"/>
-      <path d="M175 165l105 58-105 58z"/>
-      <path d="M110 330v35M340 330v35"/>
-    `),
-    imageFit: "contain"
-  },
-  {
-    id: 4,
-    title: "AirlineTickets",
-    description: "A robust backend system designed for managing high-concurrency flight bookings.",
-    tech: "Java / Spring Boot",
-    link: "https://github.com/Chanulaw/AirlineTickets",
-    image: createProjectCover("AirlineTickets", "Travel booking system", "#72b7ff", `
-      <path d="M45 215l145 28 115-133q18-20 42-15l18 4-78 164 93 47q18 9 18 29v15l-132-33-83 89-25-6 44-98-127-51z"/>
-      <path d="M275 335l84 17"/>
-      <path d="M65 95h105M65 130h70"/>
-    `),
-    imageFit: "contain"
-  },
-  {
-    id: 5,
-    title: "Visit-Sri-Lanka",
-    description: "A tourism-focused application showcasing the heritage and beauty of Sri Lanka.",
-    tech: "C / Web Fundamentals",
-    link: "https://github.com/Chanulaw/Visit-Sri-Lanka",
-    image: createProjectCover("Visit-Sri-Lanka", "Island travel guide", "#f1bd69", `
-      <circle cx="300" cy="95" r="43" fill="#f1bd69" stroke="none"/>
-      <path d="M55 330q90-95 180 0 90-95 180 0"/>
-      <path d="M230 320V155M230 170l-65-42M230 170l65-50M230 170l-13-75M230 170l58 5"/>
-      <path d="M165 128l-27-6M165 128l-6-28M295 120l14-25M295 120l27-4M217 95l-16-22M217 95l24-12M288 175l23-12"/>
-      <path d="M85 355h290"/>
-    `),
-    imageFit: "contain"
-  },
-  {
     id: 6,
     title: "OcpApplication",
     description: "An open web application platform built with custom HTML and modular web styling.",

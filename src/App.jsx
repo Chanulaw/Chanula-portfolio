@@ -89,7 +89,7 @@ const profileModes = {
     aboutText: 'I design and build practical software systems across web, mobile, backend and AI. I focus on clean implementation, scalable architecture and solutions that work for real users.',
     focus: 'Web Systems, Backend & AI',
     currentRole: 'Software Engineering Student at CINEC',
-    projectIds: [14, 15, 13, 12, 1, 4, 9, 3, 11, 10, 5, 6, 7, 2],
+    projectIds: [14, 15, 13, 12, 1, 9, 11, 10, 6, 7],
   },
   combined: {
     label: 'Combined',
@@ -100,7 +100,7 @@ const profileModes = {
     aboutText: 'I am a Software Engineering student at CINEC with a passion for building scalable, high-impact systems. As the Business Development vice president at AIESEC in CINEC, I bridge technical execution with professional strategy and take on event and program leadership roles.',
     focus: 'Web Systems & Security',
     currentRole: 'AIESEC BD VP · Event & Program Leader',
-    projectIds: [14, 15, 13, 12, 11, 9, 1, 10, 4, 3, 7, 6, 5, 2],
+    projectIds: [14, 15, 13, 12, 11, 9, 1, 10, 7, 6],
   },
   business: {
     label: 'Business',
@@ -111,7 +111,7 @@ const profileModes = {
     aboutText: "I connect ideas, teams and organisations to create meaningful outcomes. As an Event Manager, I organized Novera '26, an AIESEC in CINEC fashion show and workshop. I also served as Program Leader for IEEE Xtreme 20.0 at the IEEE Student Branch, CINEC.",
     focus: 'Business Development & Partnerships',
     currentRole: "Event Manager · Program Leader",
-    projectIds: [14, 15, 13, 11, 9, 10, 12, 1, 7, 6, 3, 5, 4, 2],
+    projectIds: [14, 15, 13, 11, 9, 10, 12, 1, 7, 6],
   },
 };
 
